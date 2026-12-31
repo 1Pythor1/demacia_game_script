@@ -1,0 +1,235 @@
+Project D
+
+<Legende>
+// = évident
+</>
+
+<Description>
+RPG a demacia, inspiration pokemon / exp 33
+
+</>
+
+<Gameplay>
+<Fight>
+Armes:
+pas de durabilité
+Un personage peux avoir plusieur catégorie d armes. Les principales on ces caractéristiques:
+-ratio sur les stat du perso (force / agility pour la plupart). Sert a déterminer les dmg max des attack. Propre a l arme spécifique et imuable
+-ratio bonus +/- contre / esqive
+-Plusieur Attack. Une fois apprise l attack est utilisable avec n importe quel arme de la catégorie.
+chaque arme possede une attack par default, Coup maladroit tres imprécis et de tier Novice
+
+Attack:
+1 statistique:
+-précision : ratio sur les dmg finaux de l attack, reduis en % par les contre et esquive, en flat par l armor
+
+une attack a en général 5 tier. Novice, Normal, Fort, Expert, Hors Norme. 
+Les 3 premier augmente la précision (100% en expert) et les dmg
+
+ Pour débloqué le tier Novice il faux une interaction sur la map. (exemple le livre d entrainement du début, 
+un dialog avec un maitre d arme etc).
+ Le tier Normal s obtient en lancant l attack (pas de condition juste utiliser x fois)
+ Le tier Fort en l ancant x fois avec une condition (attack parfait par exp)
+Les deux dernier sont des event spéciaux qui requiert des interaction sur la map (training avec un maitre exp)
+Obligation d apprendre le tier n-1 pour apprendre le tier n
+
+les attack peuvent avoir n importe quel type d'effet.
+1 coup = dégat + 1 body part (tete, corp, jambe)
+une attack peu avoir plusieur coup
+
+lancer plusieur fois la meme attack reduis grandement sa précision ainsi que celle des effet qu'elle aply cumulable 3x
+
+Contre:
+les 5 tier comme pour les attack. La ya que 1 seul contre donc la progression est plus lente (étaler sur tt le jeu). Les tier 4 et 5 rajoute juste des %bonus (pas deffet)
+
+Apuiyer sur un btn au bon moment p endant l attack enemi. (si réussi triger tjr le contre et ces effet)
+contre parfait: 
+contre sans prendre aucun dégat, trigger la riposte
+
+le contre baisse le ratio de précision d'une attack. (calculer avec le lvl du contre + ecart de stat en force et reflexe) 
+Un contre parfait c quand la precision passe a 0 (pas les dmg qui eux peuve etre reduit pas l armor, sound effect pour différencer)
+
+
+Riposte:
+une attack suplémentaire trigger apres un contre. plusieur par arme, 2 tier Novice et Fort, xp juste en lancant le contre
+
+Esquive:
+apuiyer sur un btn pendant l attack trigger l esquive, frame plus généreuse que le contre. Pas de version parfaite, pas de tier, pas propre a une arme. 
+baisse le ratio de précision d'une attack. ecart de stat en agility et reflexe) 
+- efficace que le contre en late game (son scaling est pas ouf, utile au début ou sur des attack incontrable)
+
+Armor:
+casque, plastron, jambiere, bouclier
+équipement avec durabiliter 
+reduction flat de dmg sur un coup (apliqué a la fin du calcul de dmg)
+breakable en plein combat (chaque attack use un peu, certaine sont spécalement faite pour break armor / effet spé si non armor)
+
+bouclier: bloque tt les dégat des partie cover si l endurance est au dessu de x %, baisse l agility
+
+<Magie>
+2 type:
+Spell | boost attck
+
+spell : imparable, parfois indodgeable, outrepasse l armor, nullifier par n importe que equipement en pétricite
+boost : dégat magique imparable mais physique oui, dodgeable, degat magique nullifier par la pétricite mais pas physique
+
+*magie céleste affect meme la pétricite, seule certain enemi mage seeker on la petricite t2 qui la bloque, vrm rare*
+
+seul le mage perso jouable peux use les spell. les boost dépende des attack de certaine armes
+</>
+
+<Effet>
+altération spéciale : tout et n imp
+chance d aply : % flat +/- ecart de stat
+2 type d effet: medical / autre
+</>
+
+
+
+
+<Tool list>
+<Arme>
+random : arme situationeln surtou early, ou situation scénarisé ou les arme normales son inutilisable. Exp une chaise, une houe, une branche etc. peu bloqué
+	-frape maladroite : //
+
+poin : arme de base, ne peux pas bloqué d'arme (ne bloque que les poing adverse)
+-frape maladroite : //
+-direct : 1 coup a la tete, faible coup endurance
+-combo  : 2 coup corp, 2 a la tete, gros coup endurance
+
+Epéé : arme basic / principale. Equilibrée
+-frape maladroite : //
+
+-coup destoc: 1 frappe au corp, dmg, précision, eng cp 
+dmg +, pr + | dmg ++, precision ++, aplique l effet stupéfaction, eng cp + | eng cp ++, ajoute un dexieme coup qui frape 2x moi fort les pv mais 2x plus l armure | dmg +++, precisoin +++ le dexieme coup aplique stupéfaction
+
+-coup de biai: 
+| | | 
+
+-XXX: 
+| | |
+
+Hache : arme lourde et lente, 1 hit bcp dmg focus sur le break armor. dur a parré, facile a dodge
+-frape maladroite : //
+
+-frape verticale: un grand coupde haut en bas frape au corps. dmg +, precision - dmg sur l armure x1,5, eng cp +
+dmg ++ | dmg +++, precision, degat sur l armure x3, eng cp ++ | 1/3 chance de taper a la tete, precision + | aplique l effet bone breaker, eng cp +++
+
+-XXX: 
+| | |
+
+-XXX: 
+| | |
+
+Dague : arme légere rapide. bcp de hit a peux de dmg, outrepasse une partie de l armure. facile a paré dur a dodge
+-frape maladroite : //
+-lacération:  3 hit 2 corps, 1 jambiere dmg -, precision, eng cp +
++1 hit au jamb, dmg | +1 hit au corp, + 1 hit a la tete, precision + | le dernier hit aply bleed, dmg +, cp eng ++ | precision ++, tt les coup aply bleed
+
+-XXX: 
+| | |
+
+-XXX: 
+| | |
+
+-Souvenir des Temps Divin:
+-les 3 attack default de l epee
+
+-Jugement Divin: pas d evolve, rend invulnérable toute l equipe ce tour, revoix en x0.5 tous les dmg qui devais etre pris, soigne le lanceur full vie + cleans les effect M du lanceur,
+inflige dmg+ magic a toute l equipe adverse. Le lanceur passe a 0 d endurance et 0 de recupération  d endurence jusqua la fin du fight (non boostable)
+
+-Ascention Divine: Riposte, pas d evolve. dmg ++ chaque tour sans prendre de dmg génere une statck, (perd 5 par degat pris) a 4 stack forme 2 (epee scindé) triple les stack généré par tour
+dmg +++, 16 stack forme 3 chaque dmg infligé aplique l effet bulure divine
+
+<Effet>
+-stupéfaction: eff M réduit le reflexe adverse pour ce tour, augmente x2 les dmg de riposte, ratio reflexe et agility. Ne se cumule pas d un tour a l autre, calcul l aply part raport a la base stat
+
+-bone breaker: eff A si l armure est < 1/3 durability, break la. eff M si l effet s aply sur une body part sans armure rend vulnérable cette partie (degat x2 jusqua la fin)
+une partie vulnérable baisse la force, endurance recup
+
+-bleed: eff M reduit l agility de x%, aplique x% de la max health en dmg, stackable, dure 3 tour par stack
+
+-brulure divine: effe A inflige flat dmg magic celeste * nb stack du joueur, cumulable
+</>
+
+</>
+
+
+<Armor>
+</>
+cote de maille: légere mais petit armure / dura
+acier: lourde mais grosse armure / dura
+petricite: lourde armure moyenne mais imune a la magie
+</>
+
+
+
+Chaque personage a des statistiques:
+
+-vie          : //
+-force        : un ratio important sur les dmg | un ration petit sur les blocages
+-endurance    : le pool d action executable ce tour. 
+-recupération : le nombre d'endurance regagné par tour
+-reflexe      : un ration de dégat sur les arme (élévé sur les arme légere, faible sur les lourdes)
+-agility      : qui tape en premier dans un fight
+
+un lvl (gain xP via fight) atribuable ou le joueur veux (100 max)
+
+
+</>
+
+<World>
+vue 2d comme pokemon
+
+<Ville>
+
+</>
+<Route>
+
+</>
+</>
+
+</>
+
+<Story>
+
+<Personage>
+
+<Main>
+
+<Main (homme)>
+jeunne homme d origine modeste, on le trouve ouvrier agricole dans un petit hameau. Sa mere est morte quand il étais tres jeune, Son pere quand il avais 10/12 ans (jsp quoi mettre pour la période ado, iluminateur (eglise) maybe? tres daredevil). 
+Mec normal, pas bcp de conviction idéaliste. Sa motivation principale c'est son sens de l honneur et de la morale, seul héritage de son pere (mais malgré lui, plusieur remise en cause vaine potentiel, mais écarter pour dodge la dépression). Pas vrm interraisser par l orde global ni la préservation de l administration demacienne, plus par les individu qu'il rencontre (vision coutermiste, ne vois pas les concession pour le longterme, il s en fou).
+</>
+<Second (femme)>
+
+</>
+</>
+<Side>
+<Pere de Main>
+</>
+
+<Grand pere de Main>
+</>
+
+</>
+
+<Jeune Femme du début>
+Pas importante en elle meme. Femme normal, elle est serveuse a l auberge de la Ville du début. Elle habite le meme hameau que Main et est une fille des fermier chez qui Main work.
+Meurt dans l attack du premier démon.
+Elle possede un colier(objet symbolique, je suis pas arreter sur la forme) (lien avec sa famille). 
+</>
+
+<2 Garde du début>
+Prétexte pour initier la quette de Main. Il vienne d'une ville loin, leur patrouille rentre de campagne et sont en permission pour la nuit dans le coin
+</>
+
+</>
+
+<Plot>
+
+
+Lorsquelle ce le fais voler par les Soldat du début, personne ne l aide, pas meme Main (Plan regard: son regard cherche de l aide dans la tarverne, croise celui de main qui le fuit, couarement, comme toute l assemblé). Main va s en vouloir de n avoir rien fais, ce sentir faible (moralement) et n oseras plus lui adresser la parole que le jour de sa mort, a son chevet. Sa va le marquer (scene de l enterrement), il auras comme motivation originale celle de la vanger mais surtout de se montrer a lui meme qu"il n est pas un faible (ne pas décevoir le souvenir héroic de son pere). Apres l enterement scene de vie en diaporama de Main dans sa maison dans son lit, yeux ouvert, mangeant, buvant (alcool), retournant dormir, nuit / jour qui défile, 3. Prise de concience lorsque c employeur vienne a sa porte et le licencie (les champ ayant été détruit dans l attack du démon), Il part sur les route pour retrouver les Soldat.
+</>
+</>
+
