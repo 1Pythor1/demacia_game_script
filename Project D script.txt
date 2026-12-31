@@ -174,6 +174,7 @@ Chaque personage a des statistiques:
 -agility      : qui tape en premier dans un fight
 
 un lvl (gain xP via fight) atribuable ou le joueur veux (100 max)
+on ne peux win de l xp que des mod de niveau proche au notre (evite que avec l aide de Quinn on prenne 20lv sur les mob de la foret)
 
 
 </>
@@ -182,6 +183,9 @@ un lvl (gain xP via fight) atribuable ou le joueur veux (100 max)
 vue 2d comme pokemon
 
 <Ville>
+<Uwendale>
+Ville du début, haut aux nord, protégé par les rangers, dont la famille de Quinn. La mere de Quinn est celle qui repousse l invasion du démon, le père celui qui nous donne notre premiere épee.
+</>
 
 </>
 <Route>
@@ -198,7 +202,8 @@ vue 2d comme pokemon
 <Main>
 
 <Main (homme)>
-jeunne homme d origine modeste, on le trouve ouvrier agricole dans un petit hameau. Sa mere est morte quand il étais tres jeune, Son pere quand il avais 10/12 ans (jsp quoi mettre pour la période ado, iluminateur (eglise) maybe? tres daredevil). 
+jeunne homme d origine modeste, on le trouve ouvrier agricole dans un petit hameau proche d Uwendale. Sa mere est morte quand il étais tres jeune, Son pere quand il avais 10/12 ans (jsp quoi mettre pour la période ado, iluminateur (eglise) maybe? tres daredevil). 
+Possede une plume de kayle comme en pendantif, hérité de sa famille solary, il ignore ce que c'est et pense que c'est une plume de Silverwing (tres rare quand meme)
 Mec normal, pas bcp de conviction idéaliste. Sa motivation principale c'est son sens de l honneur et de la morale, seul héritage de son pere (mais malgré lui, plusieur remise en cause vaine potentiel, mais écarter pour dodge la dépression). Pas vrm interraisser par l orde global ni la préservation de l administration demacienne, plus par les individu qu'il rencontre (vision coutermiste, ne vois pas les concession pour le longterme, il s en fou).
 </>
 <Second (femme)>
@@ -207,15 +212,18 @@ Mec normal, pas bcp de conviction idéaliste. Sa motivation principale c'est son
 </>
 <Side>
 <Pere de Main>
+Soldat dans l armée il a un code de conduite droit mais l armée ne paie pas bien. Il accepte malgré lui de faire des petite mission pour un groupe secret qui paie bien. Mais de fil en aiguillle les mission de son plus si petite et l organisation le menace lorsqu il se montre réticent. Jusqu au jour ou il assassine un chef local. Cette fois c trop il choisi de refuser bloc la next mission et est éliminé par la secte (feed Evelynn est la piste la plus probable mais n imp qui ouvre le plot)
+Solary de naissance il choisi de le cacher a son fils pour lui évité les persécution dont il a été victime. Sa crée une scition entre lui et le Grand Père pour qui l'héritage Solary est important. Il lui a cependant transmit la plume sans lui dire ce que c était
 </>
 
 <Grand pere de Main>
+Solary de naissance il est celui qui s est exiler, il parle un demacien hésitant et vis en hermite au sud du pay. Il aprendras son passer a Main et seras le premier a parler de la plume comme un artéfact ancien et puissant.
 </>
 
 </>
 
 <Jeune Femme du début>
-Pas importante en elle meme. Femme normal, elle est serveuse a l auberge de la Ville du début. Elle habite le meme hameau que Main et est une fille des fermier chez qui Main work.
+Pas importante en elle meme. Femme normal, elle est serveuse a l auberge de Uwendale. Elle habite le meme hameau que Main et est une fille des fermier chez qui Main work.
 Meurt dans l attack du premier démon.
 Elle possede un colier(objet symbolique, je suis pas arreter sur la forme) (lien avec sa famille). 
 </>
@@ -227,9 +235,33 @@ Prétexte pour initier la quette de Main. Il vienne d'une ville loin, leur patro
 </>
 
 <Plot>
+Le jeu open sur Main en train de travailler la terre. On l accompagne a travers une journé normal de travail. A la fin il se rend a Uwendale ou il fini la nuit a la taverne. On pose le plot crush sur la Femme du début et on montre qu"il est seul alors que les gens autour de lui son en groupe et rigole. Il se reveille affalé entre deux maison (il a dormi dehors, ivre). Il commence a rentrer chez lui le regard hagar quand ses yeux se pose sur la couverture d'un livre poser a l ecart sur le contoir d'un marchant. Le nom de l auteur est écrit en gros et Main reconnais le nom du commandand de la division de son père (le joueur le sais pas) il va pour l acheter le marchand est surpris parsque ya pas bcp de gens qui savent lire ici et explique que une collection d ouvrage était inclus dans son dernier arivage (une erreur il devais etre a destination de Highsilvermere). Main le feuillette constate bcp d ilustration de pose de combat a l epee et ment (il sais lire) en disant que c'est tres ilustré et qu'il devrais en comprendre le principal grace a sa. Le marchand lui vend et Main rentre chez lui. Il est en retard, se fais charier par le proprio de la ferme et retourne work.
 
+petite scene de gameplay fermier (on ramasse les œuf QTE (voi la femme du début partir en ville en disant au revoir a son pere), on beche la terre) temp qui passe sur un lever de beche sur fond de solei accéléré. On marche a traver la route 1 pour aller a Uwendale et finir dans sa taverne 
 
+/!\ pas fini /!\
 Lorsquelle ce le fais voler par les Soldat du début, personne ne l aide, pas meme Main (Plan regard: son regard cherche de l aide dans la tarverne, croise celui de main qui le fuit, couarement, comme toute l assemblé). Main va s en vouloir de n avoir rien fais, ce sentir faible (moralement) et n oseras plus lui adresser la parole que le jour de sa mort, a son chevet. Sa va le marquer (scene de l enterrement), il auras comme motivation originale celle de la vanger mais surtout de se montrer a lui meme qu"il n est pas un faible (ne pas décevoir le souvenir héroic de son pere). Apres l enterement scene de vie en diaporama de Main dans sa maison dans son lit, yeux ouvert, mangeant, buvant (alcool), retournant dormir, nuit / jour qui défile, 3. Prise de concience lorsque c employeur vienne a sa porte et le licencie (les champ ayant été détruit dans l attack du démon), Il part sur les route pour retrouver les Soldat.
+
+/!\ pas fini /!\
+on va un peu bouger sur la map (premier pas du gameplay) on va arriver dans une autre ville qui va subir une attk du meme demon et on va rencontrer Quinn sur le chemin qui va rejoindre la team pour nous help a vaincre le demon. Le demon est dans une foret vrm hard (foret == hard) et Quinn vas nous permettre de passer la zone (sans elle c mort). On va avoir un fight contre le demon qui possede des gen / zombie, meme Quinn est dépasser et on va se faire resque par Second. Elle vas carry avec sa grife marque et on va sceller le démon.
+
+On se retrouve a l auberge du village proche pour discuter de l apres, Quinn rentre vers Uwendale pour help sa famille avec les dégat, elle demande a Main si il l accompagne mais il répond que rien ne le retien la bas et qu'il vas se rendre a Ville d origine des Soldat pour réglé une affaire perso. Second vas lui dire que elle aussi dois se rendre la bas. Fin de l Intro 
+
+
+
+<---Bordel--->
+tournament de chevalier. on les trouve tout au long de l aventure, a la fin on affronte fiora et on pere mais win son respect et elle nous donne un faire part pour la réafronter, chez elle a Demacia capitale.
+
+La quette end game. Avec l aide de Quinn on va a Zephira. Le lieu est hanté, la zone est hard et ce fini sur le fight contre Ronas. Main et Quinn finissent par le raisoner et il se pardonne ses propre erreur et fais la paix avec Morgana. Son ame se déagrege enfin emporté par Agneaux. On loot le Souvenir des Temps Divin.
+Quette avec Morgana (jsp quoi)
+Si on retourne a la ville des Soldat du début on vas les trouvers. Le premier n a aucun remort et est un batar le second s en veux (peu etre le debut de la quette Morg ??)
+On fight le batar (c vrm que un brouillon...) et récupere le colier de la Femme du debut.
+Si on retourne a Uwendale sur la tombe de la femme on a la cinématique de fin ou on le rend et c émouvant blablabla (plus parsque nortre perso prend concsience de a quel point il a changer). Si on a les x point de Dileme la vision de Kayle apparais. Elle est invincible (meme pas de barre d hp, faux survivre. et en phase 3 il faut emote Cantique des Sœurs Ailées puis Demander Grace pour trigger la fin ou elle se retourne, nous dis qu'on lui ressemble, si pur, elle nous donne sa bénédiction, plan sur son heaume d ou coule une larme doré et elle prononce le nom de Ronas. On aprend Ascention Divine.
+Si on a cette fin, cinematique ou on regarde l enveloppe du faire part de Fiora et ou on se dis il ne me reste qu'une seule promesse a tenir. 
+On peu maintenant win le fight contre Fiora, elle est tres surprise de nos pouvoir divin mais promet de tenir sa langue. On la remercie et la compliment sur ses talent d épéiste. Elle nous accorde la faveur de la famille Laurent. On lui dis qu'il nous faus La retrouver, et elle nous répond qu'elle fait affreter le navire de sa famille pour un aller vers Targon.
+Scene de fin c nous qui ambarqon sur le navire puis qui se barre au soleil couchant. plan up au dessu des nuage, nuit noire et le mon targon fade sur l ecran, FIN
+
+<---/--->
 </>
 </>
 
